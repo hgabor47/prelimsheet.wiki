@@ -3,7 +3,7 @@
 
 ## Overview
 
-The `PrelimSheet` component is a JavaScript-based spreadsheet library designed for creating and manipulating spreadsheets directly within a web page. It provides essential features like setting cell values, adjusting cell types, resizing rows and columns, and managing user roles for editing permissions. This documentation will walk you through the key elements, classes, methods, and how to use this component in your projects.
+The `PrelimSheet` component is a JavaScript-based lightweight spreadsheet library designed for creating and manipulating spreadsheets directly within a web page. It provides essential features like setting cell values, adjusting cell types, resizing rows and columns, and managing user roles for editing permissions. This documentation will walk you through the key elements, classes, methods, and how to use this component in your projects.
 
 ## Demo Example
 
@@ -181,4 +181,4 @@ sheet.setCellType(_CellTypes.TEXT, "A1:B5");
 
 ## Conclusion
 
-The `PrelimSheet` component provides a robust framework for integrating spreadsheet-like functionality into web applications. With features like dynamic cell editing, user roles, and customizable cell types, it can be a powerful tool for creating interactive and data-driven interfaces.
+The `PrelimSheet` component provides a robust and lightweight framework for integrating spreadsheet-like functionality into web applications. With features like dynamic cell editing, user roles, and customizable cell types, it can be a powerful tool for creating interactive and data-driven interfaces.
